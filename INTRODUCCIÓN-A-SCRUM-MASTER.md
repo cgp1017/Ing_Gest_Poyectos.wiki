@@ -5,7 +5,7 @@ circunstancias conforme éstas cambian. La gestión ágil cobra gran importancia
 
 El Manifiesto Ágil fue desarrollado por profesionales del software en 2001 y se resume en cuatro postulados: valoración de los 
 individuos y su interacción, colaboración con el cliente, respuesta al cambio y priorización del software funcional sobre 
-la documentación exhaustiva. Además establece 12 principios, algunos de ellos son: satisfacer al cliente con entregas tempranas
+la documentación exhaustiva.  Además establece 12 principios, algunos de ellos son: satisfacer al cliente con entregas tempranas
 y continuas de software valioso, fomentar la colaboración diaria entre negocio y desarrolladores o maximizar la simplicidad para 
 evitar trabajo no necesario. 
 
