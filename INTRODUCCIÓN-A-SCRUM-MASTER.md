@@ -9,7 +9,7 @@ la documentación exhaustiva.  Además establece 12 principios, algunos de ellos
 y continuas de software valioso, fomentar la colaboración diaria entre negocio y desarrolladores o maximizar la simplicidad para 
 evitar trabajo no necesario. 
 
-Existen varios tipos de proyectos. 
+Existen varios tipos de modelos y prácticas para mejorar la calidad y eficiencia de los proyectos:
 * Pueden desarrollarse de forma completa, donde se establece una descripción detallada de lo que
 se desea obtener al inicio del proyecto. En cambio, si no se dispone de esa información se trata de un desarrollo incremental, que 
 puede ser continuo o iterativo. 
