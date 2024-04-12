@@ -9,6 +9,9 @@ la documentación exhaustiva. Además establece 12 principios, algunos de ellos 
 y continuas de software valioso, fomentar la colaboración diaria entre negocio y desarrolladores o maximizar la simplicidad para 
 evitar trabajo no necesario. 
 
+Scrum es un modelo ágil caracterizado por equipos autónomos que comparten su conocimiento, basan la calidad en la 
+creatividad individual, solapan fases de desarrollo e implementan estrategias incrementales.
+
 # GLOSARIO DE TÉRMINOS
 # DIAGRAMA CONCEPTUAL
 # PREGUNTAS DE COMPRENSIÓN
