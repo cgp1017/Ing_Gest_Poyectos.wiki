@@ -17,13 +17,11 @@ puede ser continuo o iterativo.
 tiempo todas las fases. 
 * Los diferentes modelos pueden ubicar el conocimiento en procesos (conocimiento explícito) o en personas
 (conociento táctico).
-
-La ingeniería secuencial tiene como objetivo ofrecer resultados predecibles mediante prácticas de planificación tradicional. 
-En contraste, la gestión evolutiva busca entregar un producto mínimo viable y aumentar su valor continuamente con desarrollo 
+* La ingeniería secuencial tiene como objetivo ofrecer resultados predecibles mediante prácticas de planificación tradicional. 
+* En contraste, la gestión evolutiva busca entregar un producto mínimo viable y aumentar su valor continuamente con desarrollo 
 incremental y solapamiento de fases. Se puede llevar a cabo con producción basada en procesos (ingeniería concurrente) 
 o en personas (agilidad), centrándose en la calidad de los procesos y el conocimiento tácito de las personas.
-
-Scrum es un modelo ágil caracterizado por equipos autónomos que comparten su conocimiento, basan la calidad en la 
+* Scrum es un modelo ágil caracterizado por equipos autónomos que comparten su conocimiento, basan la calidad en la 
 creatividad individual, solapan fases de desarrollo e implementan estrategias incrementales.                                                                               
 Además, enfatiza la calidad del resultado en el conocimiento tácito de las personas y su creatividad. Por otra parte promueve equipos autónomos 
 y autogestionados que comparten conocimiento para aprenden juntos. 
