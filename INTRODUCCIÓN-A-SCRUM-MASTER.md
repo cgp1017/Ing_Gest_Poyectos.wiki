@@ -13,7 +13,7 @@ Existen varios tipos de modelos y prácticas para mejorar la calidad y eficienci
 * Pueden desarrollarse de forma completa, donde se establece una descripción detallada de lo que
 se desea obtener al inicio del proyecto. En cambio, si no se dispone de esa información se trata de un desarrollo incremental, que 
 puede ser continuo o iterativo. 
-* En función de la forma de trabajar puede ser secuencial donde se divide el trabajo en fases o concurrente si se solapan en el
+* En función de la forma de trabajar puede ser secuencial en el que se divide el trabajo en fases o concurrente si se solapan en el
 tiempo todas las fases. 
 * Los diferentes modelos pueden ubicar el conocimiento en procesos (conocimiento explícito) o en personas
 (conociento táctico).
