@@ -38,4 +38,7 @@ Por ello, scrum encaja dentro de las características de la gestión ágil.
 
 # DIAGRAMA CONCEPTUAL
 # PREGUNTAS DE COMPRENSIÓN
+* ¿Cuál es la principal diferencia entre gestión de proyectos predictiva y gestión ágil? 
+La gestión de proyectos predictiva se centra en proyectos fijos mientras que la gestión ágil se puede adaptar a cambios.
+
 # ENLACES DE INTERÉS
