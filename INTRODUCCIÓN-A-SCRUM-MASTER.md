@@ -35,8 +35,6 @@ Por ello, scrum encaja dentro de las características de la gestión ágil.
 * Desarrollo: Proceso de creación del proyecto.
 * Trabajo: Forma de abordar las tareas del proyecto.
 * Conocimiento: Ubicación del conocimiento necesario para el proyecto, que puede ser explícito (basado en procesos) o tácito (basado en personas). En el conocimiento explícito, la calidad del resultado depende más de los procesos, mientras que en el tácito depende más de las habilidades y experiencia de las personas.
-* Ingeniería secuencial: También conocida como gestión predictiva, busca resultados predecibles mediante un enfoque completo de desarrollo y prácticas de planificación tradicional.
-* Gestión evolutiva: Busca entregar rápidamente un producto mínimo viable y aumentar su valor de manera continua. Emplea una estrategia de solapamiento de fases y desarrollo incremental, pudiendo ser basada en procesos (ingeniería concurrente) o en personas (agilidad).
 
 # DIAGRAMA CONCEPTUAL
 # PREGUNTAS DE COMPRENSIÓN
