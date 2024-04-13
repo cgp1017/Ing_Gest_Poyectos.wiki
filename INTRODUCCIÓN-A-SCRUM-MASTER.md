@@ -27,6 +27,7 @@ y autogestionados que comparten conocimiento para aprenden juntos.
 Por ello, scrum encaja dentro de las características de la gestión ágil.
 
 # GLOSARIO DE TÉRMINOS
+* Agilidad: capacidad de adaptarse y responder rápidamente a los cambios en un proyecto, entregando resultados de forma eficiente y rápida. 
 # DIAGRAMA CONCEPTUAL
 # PREGUNTAS DE COMPRENSIÓN
 # ENLACES DE INTERÉS
