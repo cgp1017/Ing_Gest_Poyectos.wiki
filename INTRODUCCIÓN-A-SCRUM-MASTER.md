@@ -12,7 +12,7 @@ evitar trabajo no necesario.
 Existen varios tipos de modelos y prácticas para mejorar la calidad y eficiencia de los proyectos:
 *Pueden desarrollarse de forma completa, donde se establece una descripción detallada de lo que
 se desea obtener al inicio del proyecto o de forma incremental si no se dispone de esa información. 
-* En función de la forma de trabajar puede ser secuencial en el que se divide el trabajo en fases o concurrente si se solapan en el
+* En función de la forma de trabajar pueden ser secuencial en el que se divide el trabajo en fases o concurrente si se solapan en el
 tiempo todas las fases. 
 * Los diferentes modelos pueden ubicar el conocimiento en procesos (conocimiento explícito) o en personas
 (conociento táctico).
