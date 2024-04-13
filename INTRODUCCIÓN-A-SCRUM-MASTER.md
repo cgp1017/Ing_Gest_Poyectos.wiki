@@ -10,9 +10,8 @@ y continuas de software valioso, fomentar la colaboración diaria entre negocio 
 evitar trabajo no necesario. 
 
 Existen varios tipos de modelos y prácticas para mejorar la calidad y eficiencia de los proyectos:
-* Pueden desarrollarse de forma completa, donde se establece una descripción detallada de lo que
-se desea obtener al inicio del proyecto. En cambio, si no se dispone de esa información se trata de un desarrollo incremental, que 
-puede ser continuo o iterativo. 
+*Pueden desarrollarse de forma completa, donde se establece una descripción detallada de lo que
+se desea obtener al inicio del proyecto o de forma incremental si no se dispone de esa información. 
 * En función de la forma de trabajar puede ser secuencial en el que se divide el trabajo en fases o concurrente si se solapan en el
 tiempo todas las fases. 
 * Los diferentes modelos pueden ubicar el conocimiento en procesos (conocimiento explícito) o en personas
