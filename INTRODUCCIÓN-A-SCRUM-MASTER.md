@@ -30,6 +30,9 @@ Por ello, scrum encaja dentro de las características de la gestión ágil.
 * Agilidad: capacidad de adaptarse y responder rápidamente a los cambios en un proyecto, entregando resultados de forma eficiente y rápida. 
 * Gestión de proyectos predictiva: modelo de gestión de proyectos que se centra en la planificación detallada, el cumplimiento de plazos y presupuestos predefinidos y la entrega de un producto final que cumpla todas las funcionalidades del proyecto inicial. Tiene su origen en la Revolución Industrial.
 * Ingeniería de procesos: se centra en priorizar la calidad de los procesos utilizados antes que la cualificación de los empleados para obtener un producto de buena calidad.
+* Manifiesto ágil: conjunto de valores y principios que guían los métodos ágiles de desarrollo del software. Enfatiza, entre otras cosas, la importancia de la colaboración con el cliente, el software funcional y la respuesta al cambio.
+* Scrum:
+
 
 # DIAGRAMA CONCEPTUAL
 # PREGUNTAS DE COMPRENSIÓN
