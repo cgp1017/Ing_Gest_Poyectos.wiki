@@ -14,5 +14,6 @@ Los artefactos de scrum son sus herramientas. Son habituales el gráfico de avan
 # Diagrama conceptual
 # Preguntas de comprensión
 · ¿En qué se diferencian los comprometidos y los implicados?
+
 · ¿En qué se diferencian un grupo de trabajo y un equipo?
 # Enlaces de interés
