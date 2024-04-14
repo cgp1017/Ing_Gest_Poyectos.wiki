@@ -2,6 +2,7 @@
 Los componentes del ciclo estándar de scrum son el equipo scrum, los artefactos y los eventos. Para comenzar, se plantea el objetivo y se van desarrollando las funcionalidades. Cada sprint finaliza con un incremento del proyecto, la duración de este puede ser de una a seis semanas y el equipo realiza reuniones breves diarias para monitorizar la evolución de cada sprint. 
 
 Para manejar la evolución del proyecto se lleva a cabo una serie de tácticas que son la revisión de las iteraciones, se revisa funcionalmente el resultado al finalizar cada sprint; el desarrollo incremental al final de cada iteración se ofrece una parte operativa del proyecto; el solapamiento de fases, las fases avanzan de forma simultánea; la autogestión que agiliza la toma de decisiones y la colaboración de forma abierta de todo el equipo.
+
 Durante el desarrollo del proyecto intervienen los comprometidos, que intervienen directamente en la construcción del producto o el desarrollo del servicio, y los implicados, que son otras partes interesadas como la dirección, comerciales…
 
 El equipo scrum esta formado por diferentes roles. El propietario del producto que es quien toma las decisiones del cliente, su responsabilidad es el valor del producto y recae en una única persona. Además, es quien decide en última instancia cómo será el producto final y se responsabiliza de cumplir con los plazos de entrega, tiene un conocimiento experto sobre el entorno del cliente y todo el equipo debe respetar sus decisiones. Los desarrolladores (entre 3 y 9), que son profesionales multifuncionales que trabajan de forma solidaria con responsabilidad compartida equitativamente con el fin de conseguir el mayor valor posible para la visión del cliente. El scrum máster que es el responsable del cumplimiento de las reglas del marco de scrum, se encarga de moderar las reuniones scrum diarias y soluciona las dificultades e impedimentos para que el sprint siga avanzando.
@@ -12,4 +13,6 @@ Los artefactos de scrum son sus herramientas. Son habituales el gráfico de avan
 # Glosario de términos
 # Diagrama conceptual
 # Preguntas de comprensión
+· ¿En qué se diferencian los comprometidos y los implicados?
+· ¿En qué se diferencian un grupo de trabajo y un equipo?
 # Enlaces de interés
