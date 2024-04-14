@@ -1,4 +1,4 @@
-# RESUMEN DE CONTENIDOS
+# Resumen de contenidos
 La **gestión ágil** surge como antítesis de la gestión de proyectos predictiva. Mientras que la gestión predictiva se centra en planificar 
 y cumplir con plazos y presupuestos fijos, la gestión ágil parte de un mínimo viable y desarrolla el proyecto adaptándose a las
 circunstancias conforme éstas cambian. 
@@ -26,7 +26,7 @@ Además, enfatiza la calidad del resultado en el conocimiento tácito de las per
 y autogestionados que comparten conocimiento para aprenden juntos. 
 Por ello, scrum encaja dentro de las características de la gestión ágil.
 
-# GLOSARIO DE TÉRMINOS
+# Glosario de términos
 * Agilidad: capacidad de adaptarse y responder rápidamente a los cambios en un proyecto, entregando resultados de forma eficiente y rápida. 
 * Gestión de proyectos predictiva: modelo de gestión de proyectos que se centra en la planificación detallada, el cumplimiento de plazos y presupuestos predefinidos y la entrega de un producto final que cumpla todas las funcionalidades del proyecto inicial. Tiene su origen en la Revolución Industrial.
 * Ingeniería de procesos: se centra en priorizar la calidad de los procesos utilizados antes que la cualificación de los empleados para obtener un producto de buena calidad.
@@ -36,11 +36,11 @@ Por ello, scrum encaja dentro de las características de la gestión ágil.
 * Trabajo: Forma de abordar las tareas del proyecto.
 * Conocimiento: Ubicación del conocimiento necesario para el proyecto, que puede ser explícito (basado en procesos) o tácito (basado en personas). En el conocimiento explícito, la calidad del resultado depende más de los procesos, mientras que en el tácito depende más de las habilidades y experiencia de las personas.
 
-# DIAGRAMA CONCEPTUAL
-# PREGUNTAS DE COMPRENSIÓN
+# Diagrama conceptual
+# Preguntas de comprensión
 * ¿Cuál es la principal diferencia entre gestión de proyectos predictiva y gestión ágil? 
 La gestión de proyectos predictiva se centra en proyectos fijos mientras que la gestión ágil se puede adaptar a cambios.
 * ¿Qué es scrum y cuáles son sus principales características?
 
 
-# ENLACES DE INTERÉS
+# Enlaces de interés
