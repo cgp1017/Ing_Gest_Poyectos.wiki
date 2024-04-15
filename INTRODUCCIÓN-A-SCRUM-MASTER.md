@@ -45,5 +45,7 @@ software.
 La gestión de proyectos predictiva se centra en proyectos fijos mientras que la gestión ágil se puede adaptar a cambios.
 * ¿Qué es scrum y cuáles son sus principales características?
 Scrum es un modelo de desarrollo ágil que se caracteriza por equipos autónomos, colaborativos y orientados a la entrega incremental de software funcional. Se enfoca en la adaptación al cambio, la interacción continua entre los miembros del equipo y la respuesta rápida a las necesidades del cliente
+* ¿Qué es el manifiesto ágil?
+El Manifiesto Ágil es un conjunto de valores y principios que guían los métodos ágiles de desarrollo de software. 
 
 # Enlaces de interés
