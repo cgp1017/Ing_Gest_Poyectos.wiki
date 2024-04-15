@@ -44,6 +44,6 @@ software.
 * ¿Cuál es la principal diferencia entre gestión de proyectos predictiva y gestión ágil? 
 La gestión de proyectos predictiva se centra en proyectos fijos mientras que la gestión ágil se puede adaptar a cambios.
 * ¿Qué es scrum y cuáles son sus principales características?
-
+Scrum es un modelo de desarrollo ágil que se caracteriza por equipos autónomos, colaborativos y orientados a la entrega incremental de software funcional. Se enfoca en la adaptación al cambio, la interacción continua entre los miembros del equipo y la respuesta rápida a las necesidades del cliente
 
 # Enlaces de interés
