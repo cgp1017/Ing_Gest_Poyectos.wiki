@@ -9,6 +9,20 @@ El equipo scrum esta formado por diferentes roles. El propietario del producto q
  
 Los artefactos de scrum son sus herramientas. Son habituales el gráfico de avance que indica el trabajo pendiente y la velocidad de trabajo, el gráfico de producto que indica el trabajo completado, el definition of ready que indica cuando una historia se puede descomponer en tareas y el definition of done que indica cuando una parte del trabajo esta terminada. A parte de estos, los tres artefactos clave más extendidos son pila del producto que es el inventario de funcionalidades, mejoras, tecnología y corrección de errores que deben incorporarse al producto a través de los sucesivos sprints, su característica esencial es que contiene información viva en continua evolución y su objetivo es describir el estado que tendrá el producto en el futuro; pila del sprint que es la lista de todas las tareas necesarias para construir las historias de usuario que se van a realizar en un sprint, debe incluir solo la información necesaria y debe definir y estar alineada con el objetivo del sprint; e incremento que es la parte de producto producida en un sprint y que se encuentra en condiciones de ser entregada al cliente, es decir, terminada probada y operativa, su objetivo es cumplir con las medidas de calidad que requiere el producto.
 
+Scrum, un marco ágil de gestión de proyectos, se basa en un conjunto de actividades clave que garantizan la entrega continua de valor al cliente. Estas actividades se basan en eventos específicos que guían el trabajo del equipo a través de ciclos iterativos e incrementales, lo que le permite adaptarse rápidamente a los cambios y prioridades del proyecto.
+
+El sprint es el núcleo de Scrum, es una unidad de tiempo fija y continua. En él se realiza un trabajo específico con el objetivo de producir el complemento a realizar al final del mismo. Marca el ritmo del equipo y proporciona el marco para otras actividades de Scrum.
+
+La reunión de planificación de sprint comienza cada ciclo de trabajo y reúne a todo el equipo, incluidos el Scrum Master, el propietario del producto y los desarrolladores. En esta reunión, se establecen prioridades, determina qué funciones se implementarán y planifica cómo se realizará el trabajo durante el sprint.
+
+Un scrum diario es una reunión breve de aproximadamente 15 minutos en la que los desarrolladores sincronizan su trabajo, comparten el progreso y discutir posibles obstáculos. Esta reunión fomenta la apertura, la colaboración y la resolución rápida de problemas.
+
+Al final de cada ciclo de desarrollo, se lleva a cabo una revisión del sprint que permite al equipo mostrar el progreso al propietario del producto y a otras partes interesadas y recibir comentarios para cambios futuros.
+
+La Retrospectiva del Sprint brinda al equipo la oportunidad de reflexionar sobre la forma en que están trabajando, identificar áreas de mejora y planificar actividades específicas para el próximo Sprint. Este es un momento importante para la mejora continua y el fortalecimiento del equipo.
+
+Además de estas actividades, la medición y estimación ágil son fundamentales para Scrum. Las métricas (como los puntos de la historia) se utilizan para evaluar la dificultad y el esfuerzo de una tarea y están diseñadas para establecer objetivos realistas en el "momento ideal".
+
 
 # Glosario de términos
 # Diagrama conceptual
