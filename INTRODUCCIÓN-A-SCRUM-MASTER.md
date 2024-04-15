@@ -40,6 +40,9 @@ software.
 * Conocimiento: Ubicación del conocimiento necesario para el proyecto, que puede ser explícito (basado en procesos) o tácito (basado en personas). En el conocimiento explícito, la calidad del resultado depende más de los procesos, mientras que en el tácito depende más de las habilidades y experiencia de las personas.
 
 # Diagrama conceptual
+
+![DIAGRAMA INTRODUCCIÓN](https://github.com/cgp1017/Ing_Gest_Poyectos/assets/162353075/bb55bdfc-56b2-4e10-ac3e-e3e1384fead1)
+
 # Preguntas de comprensión
 * ¿Cuál es la principal diferencia entre gestión de proyectos predictiva y gestión ágil? 
 La gestión de proyectos predictiva se centra en proyectos fijos mientras que la gestión ágil se puede adaptar a cambios.
@@ -49,3 +52,4 @@ Scrum es un modelo de desarrollo ágil que se caracteriza por equipos autónomos
 El Manifiesto Ágil es un conjunto de valores y principios que guían los métodos ágiles de desarrollo de software. 
 
 # Enlaces de interés
+
