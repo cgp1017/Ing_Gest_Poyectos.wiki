@@ -38,7 +38,7 @@ Además de estas actividades, la medición y estimación ágil son fundamentales
 ·**Medición y estimación ágil**: proceso clave de Scrum que utiliza métricas como puntos de la historia para evaluar la dificultad y el esfuerzo de la tarea y establecer objetivos realistas
 
 # Diagrama conceptual
-  ![Diagrama]("C:\Users\Usuario\OneDrive\Escritorio\Segundo Cuatri SEGUNDO\Ingeniería y gestión de proyectos de software clínico\Diagrama software.drawio.png")
+  ![Diagrama software drawio](https://github.com/cgp1017/Ing_Gest_Poyectos/assets/162352950/f627802b-8550-457e-871c-2307f16b17c8)
 # Preguntas de comprensión
 · ¿En qué se diferencian los comprometidos y los implicados?
 
