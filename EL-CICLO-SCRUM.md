@@ -30,4 +30,9 @@ Además de estas actividades, la medición y estimación ágil son fundamentales
 · ¿En qué se diferencian los comprometidos y los implicados?
 
 · ¿En qué se diferencian un grupo de trabajo y un equipo?
+
+· ¿Quiénes participan en la reunión de planificación de Sprint y cual es su objetivo?
+
+·¿Qué importancia tiene la medición y estimación ágil en Scrum? ¿Qué problemas habría si no se planteasen?
+
 # Enlaces de interés
