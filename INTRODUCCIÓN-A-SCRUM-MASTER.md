@@ -52,4 +52,4 @@ Scrum es un modelo de desarrollo ágil que se caracteriza por equipos autónomos
 El Manifiesto Ágil es un conjunto de valores y principios que guían los métodos ágiles de desarrollo de software. 
 
 # Enlaces de interés
-
+https://proyectosagiles.org/que-es-scrum/
