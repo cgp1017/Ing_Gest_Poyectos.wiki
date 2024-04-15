@@ -26,11 +26,17 @@ Además de estas actividades, la medición y estimación ágil son fundamentales
 
 # Glosario de términos
 · **Sprint**: elemento más fundamental, es el nombre de cada etapa de trabajo con un objetivo concreto dentro del proyecto. Tienen duración fija y constante
+
 ·**Reunión de planificación del Sprint**: punto de partida de cada sprint en Scrum. Se establecen prioridades y necesidades y se determinan las funcionalidades que serán incorporadas al producto al finalizar el sprint
+
 ·**Scrum diario**: reunión breve en la que los desarrolladores sincronizan el trabajo y establecen el plan para las 24h siguientes
+
 ·**Revisión del sprint**: reunión al final de cada ciclo de desarrollo donde se muestra el progreso del producto y se recibe retroalimentación
+
 ·**Retrospectiva del sprint**: se centra en el marco de trabajo. Reunión en la que se revisa cada sprint y se planifica el siguiente. Se reflexiona sobre la forma del trabajo realizado, identificando fortalezas y debilidades.
+
 ·**Medición y estimación ágil**: proceso clave de Scrum que utiliza métricas como puntos de la historia para evaluar la dificultad y el esfuerzo de la tarea y establecer objetivos realistas
+
 # Diagrama conceptual
 # Preguntas de comprensión
 · ¿En qué se diferencian los comprometidos y los implicados?
