@@ -49,5 +49,7 @@ Además de estas actividades, la medición y estimación ágil son fundamentales
 
 # Enlaces de interés
 https://proyectosagiles.org/como-funciona-scrum/
+
 https://www2.deloitte.com/es/es/pages/technology/articles/ceremonias-scrum.html
+
 https://www.institutoagile.com/post/estimaciones-con-story-points-en-scrum
