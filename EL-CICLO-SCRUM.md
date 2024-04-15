@@ -25,6 +25,14 @@ Además de estas actividades, la medición y estimación ágil son fundamentales
 
 
 # Glosario de términos
+·**Propietario del Producto (Product Owner)**: Es el responsable de tomar decisiones en nombre del cliente y asegurar el valor del producto. Administra la Pila del Producto y se encarga de exponer la visión del producto y las historias de usuario.
+
+·**Desarrollador (Developer)**: Son los profesionales que forman parte del equipo encargado de crear el incremento del producto en cada sprint. Son multifuncionales y responsables del desarrollo conjunto del producto, trabajando de manera solidaria y colaborativa.
+
+·**Scrum Master**: Es el responsable de asegurar que el equipo sigue las reglas de Scrum. Facilita la comprensión del marco de trabajo y asesora tanto al Product Owner como a los Desarrolladores. Se encarga de moderar las reuniones diarias, gestionar las dificultades de dinámica de grupo y resolver los impedimentos que surjan durante el sprint.
+
+·**Incremento (Increment)**: Es la parte de producto producida al final de cada sprint y que está en condiciones de ser entregada al cliente. Debe estar terminada, probada y operativa. Se busca que cada sprint genere un incremento del producto, cumpliendo con las medidas de calidad necesarias.
+
 · **Sprint**: elemento más fundamental, es el nombre de cada etapa de trabajo con un objetivo concreto dentro del proyecto. Tienen duración fija y constante
 
 ·**Reunión de planificación del Sprint**: punto de partida de cada sprint en Scrum. Se establecen prioridades y necesidades y se determinan las funcionalidades que serán incorporadas al producto al finalizar el sprint
